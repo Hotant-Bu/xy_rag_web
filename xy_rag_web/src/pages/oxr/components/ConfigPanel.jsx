@@ -77,8 +77,8 @@ export default function ConfigPanel({
                     <button className="text-btn retry-button" id="retry-button" type="button" hidden={!status.showRetry} onClick={onRetry}>重试</button>
                 </section>
                 <section className="config-section config-about" aria-labelledby="about-title">
-                    <h2 className="config-heading" id="about-title">关于 OXR</h2>
-                    <p>OXR（Optical Everything Recognition，光学全要素识别），可将 PDF 和文档图像转换为适合智能体使用的 Markdown 或 JSON 数据，并附带版面坐标。</p>
+                    <h2 className="config-heading" id="about-title">关于 OER</h2>
+                    <p>OER（Optical Everything Recognition，光学全要素识别），可将 PDF 和文档图像转换为适合智能体使用的 Markdown 或 JSON 数据，并附带版面坐标。</p>
                 </section>
             </div>
         </aside>
