@@ -11,7 +11,7 @@ const navItems = [
   { path: '/collections', label: '集合管理', icon: Database },
   { path: '/data-types', label: '数据类型', icon: Layers },
   { path: '/layout-analyze', label: '版面分析', icon: ScanSearch },
-  { path: '/oxr', label: 'OXR 解析', icon: ScanText },
+  { path: '/oxr', label: 'OER 解析', icon: ScanText },
 ]
 
 /**
